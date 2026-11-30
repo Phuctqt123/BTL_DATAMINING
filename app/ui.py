@@ -91,7 +91,9 @@ h1, h2, h3 {{ font-weight: 800 !important; letter-spacing: .01em; color: {BLACK}
 }}
 [data-testid="stFileUploaderDropzone"] {{ background:{CREAM}; }}
 [data-testid="stExpander"] summary p {{ font-weight:700; }}
-[data-testid="stPlotlyChart"] {{ background:#fff; border:2px solid {BLACK}; border-radius:18px; padding:8px 6px 10px; overflow:visible; }}
+[data-testid="stPlotlyChart"] {{ position:relative; }}
+[data-testid="stPlotlyChart"]::after {{ content:""; position:absolute; inset:0; border:2px solid {BLACK};
+                                       border-radius:18px; pointer-events:none; }}
 [data-testid="stAlert"] {{ border-radius:14px; border:2px solid {BLACK}; }}
 
 /* ---------- Khối tự dựng ---------- */

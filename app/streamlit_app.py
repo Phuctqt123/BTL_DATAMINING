@@ -136,6 +136,8 @@ with tabs[0]:
                       hover_data=["Customer ID", "Frequency"])
     fig2.update_traces(marker=dict(size=6, line=dict(width=0.4, color=ui.BLACK)))
     fig2.update_layout(height=400, title="Recency và Monetary theo phân khúc", legend_title=None,
+                       legend=dict(orientation="h", y=1.02, yanchor="bottom", x=0, traceorder="reversed"),
+                       margin=dict(t=90),
                        xaxis_title="Số ngày từ lần mua cuối", yaxis_title="Tổng chi tiêu (£, log)")
     right.plotly_chart(fig2, width="stretch")
 

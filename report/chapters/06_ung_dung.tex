@@ -33,30 +33,32 @@ Các thành phần chính gồm:
 \item \texttt{segmentation.py}: nhận diện loại tệp đầu vào (giao dịch thô hoặc bảng đặc trưng) và chạy luồng ở Hình~\ref{fig:app_flow}.
 \item \texttt{strategies.py}: bảng chiến lược marketing và mẫu email cho từng persona.
 \item \texttt{streamlit\_app.py}: giao diện người dùng.
+\item \texttt{ui.py}: bảng màu, kiểu hiển thị và các khối giao diện dùng chung.
 \end{itemize}
 
 \subsection{Chức năng giao diện}
 
-Giao diện gồm năm thẻ:
+Giao diện gồm sáu thẻ:
 \begin{enumerate}[leftmargin=1.8em]
-\item \textbf{Tổng quan:} số khách, số phân khúc, tổng doanh thu, số khách ngoại biên; biểu đồ tỷ trọng khách và doanh thu theo phân khúc, biểu đồ phân tán Recency--Monetary (Hình~\ref{fig:app_overview}).
+\item \textbf{Tổng quan:} số khách, số phân khúc, tổng doanh thu, số khách ngoại biên; thẻ tóm tắt bốn nhóm khách; biểu đồ tỷ trọng khách và doanh thu theo phân khúc, biểu đồ phân tán Recency--Monetary (Hình~\ref{fig:app_overview}).
 \item \textbf{Hồ sơ phân khúc:} Radar Chart, bảng trung bình tám đặc trưng và mô tả chi tiết từng persona.
-\item \textbf{Chiến lược marketing:} mục tiêu, khuyến mãi đề xuất, kênh, tần suất, KPI theo dõi và mẫu email cá nhân hóa cho từng phân khúc; cho phép tải danh sách khách của phân khúc kèm nội dung chiến dịch (Hình~\ref{fig:app_strategy}).
-\item \textbf{Tra cứu khách hàng:} nhập \texttt{Customer ID} để xem phân khúc, tám đặc trưng so với trung vị toàn tập, cảnh báo nếu khách bị DBSCAN đánh dấu ngoại biên, và đề xuất hành động.
-\item \textbf{Phân khúc dữ liệu mới:} tải lên tệp giao dịch hoặc bảng đặc trưng, xem nhật ký làm sạch, phân bố phân khúc và tải kết quả về dạng CSV. Người dùng có thể giữ ngày mốc mặc định (ngày giao dịch cuối cộng một) hoặc tự chọn.
+\item \textbf{Marketing:} mục tiêu, khuyến mãi đề xuất, kênh, tần suất, KPI theo dõi và mẫu email cá nhân hóa cho từng phân khúc; cho phép tải danh sách khách của phân khúc kèm nội dung chiến dịch (Hình~\ref{fig:app_strategy}).
+\item \textbf{Tra cứu khách:} nhập \texttt{Customer ID} để xem phân khúc, tám đặc trưng so với trung vị toàn tập, cảnh báo nếu khách bị DBSCAN đánh dấu ngoại biên, và đề xuất hành động.
+\item \textbf{Dữ liệu mới:} tải lên tệp giao dịch hoặc bảng đặc trưng, xem nhật ký làm sạch, phân bố phân khúc và tải kết quả về dạng CSV. Người dùng có thể giữ ngày mốc mặc định (ngày giao dịch cuối cộng một) hoặc tự chọn.
+\item \textbf{Giải thích mô hình:} độ trung thành của cây đại diện, độ quan trọng đặc trưng, luật của cây và đường đi của một khách qua cây (mục~\ref{sec:explain}).
 \end{enumerate}
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.8\textwidth]{graphics/c6_app_overview.jpg}
+\includegraphics[width=0.76\textwidth]{graphics/c6_app_overview.jpg}
 \caption{Thẻ Tổng quan của ứng dụng.}
 \label{fig:app_overview}
 \end{figure}
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.8\textwidth]{graphics/c6_app_strategy.jpg}
-\caption{Thẻ Chiến lược marketing với mẫu email cho phân khúc Cần níu kéo.}
+\includegraphics[width=0.76\textwidth]{graphics/c6_app_strategy.jpg}
+\caption{Thẻ Marketing với kế hoạch chiến dịch và mẫu email cho phân khúc Cần níu kéo.}
 \label{fig:app_strategy}
 \end{figure}
 
